@@ -1,0 +1,18 @@
+SEALED ARCHIVE MANIFEST
+format: 1
+tool: seal_archive.py 1.0
+author: Georg Ernest
+created: 2026-10-19T18:48:32-04:00 (this computer's clock; the timestamp is the proof of time)
+folder: archive-2026-10-18f
+algorithm: sha256
+files: 6
+bytes: 60887132
+excluded: .DS_Store, ._*, Thumbs.db, desktop.ini, ~$*, __pycache__, *.pyc, .git, .ipynb_checkpoints
+skipped links: none
+
+ac4f052bfb540805946fda34ad53a4bf3ff07c7a8349d0b693e1223f9395514f  14462  2026-10-18-gated-restore-letter.md
+297d5c5c41ffc5825b9987994b1c7af3e01773ce2a4423cedb8bd0e62cc1b071  2709  2026-10-18-pump-path-analysis.md
+db5f97d6c65dff11e43ad2455293bde20dc6ea4368d9ddd9a54dbefdea79cfd0  10122  OUTCOME_c10_gated_restore.md
+268065cacf0cf94223402f1b225c0d47097ab34a29adccdc5f64f40edbfa0e7f  2567  OUTCOME_pump_path.md
+662bd4bdd80ca2e640c550096b1aeada791a40afce6be63ce0021d6fabd28c76  36402  c10_gated_restore.py
+2a2d23b0d44e06960444f98b3e285de5c974049d6fbf2be7e5e525571c0d80a9  60820870  lab/c10_gated_restore.npz

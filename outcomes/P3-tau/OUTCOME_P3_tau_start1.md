@@ -1,0 +1,10 @@
+PREDICTION_P3_tau.md
+SEAL 5b206343263db1347e3ad46ee04504119ae1447ed3df563bca897be30869d354
+SCRIPT f856684309aa583f0242f7a60699e969598822a19ecb7b69de3e0107ec205d5c bytes 21123 CR 0 LF 606
+LIBRARY 1d412410f242ec034a234f651a11048fe05d76c97ce553e0ae24d9038c56de75
+LIBRARY CHECK FAIL FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Georg\\wren-local\\lab\\P3_tau\\CRITERIA_plain_ffxy.md'
+Python 3.12.10
+NumPy 2.5.3
+WALL 0.281 s
+STOP library check
+ET 2026-11-07 15:47:55 -05:00

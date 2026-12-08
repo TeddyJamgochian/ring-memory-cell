@@ -1,0 +1,19 @@
+SEALED ARCHIVE MANIFEST
+format: 1
+tool: seal_archive.py 1.0
+author: Georg Ernest
+created: 2026-10-19T20:15:57-04:00 (this computer's clock; the timestamp is the proof of time)
+folder: archive-2026-10-19
+algorithm: sha256
+files: 7
+bytes: 265913788
+excluded: .DS_Store, ._*, Thumbs.db, desktop.ini, ~$*, __pycache__, *.pyc, .git, .ipynb_checkpoints
+skipped links: none
+
+ea5f755de20ebce8b61be2a6b79c2487e67266b14b5a7659cb4f2098fc3ec53e  12269  2026-10-19-restore-miss-letter.md
+5ea13b93abf3787a2a2fafccf5b5882edd0fb3af06b599e121722d7cb78ae51e  15132  OUTCOME_c10_restore_miss.md
+fc4cae42a2dffc7aa9f29e3ddc727a32c1893d1cf15f01c569433756c08a7d85  3925  OUTCOME_c10_restore_miss_A.md
+e068c13e183a13d4a8f92635ca0c0a8e5124849154f3ad15d90bee2b7d9c8db9  53434  c10_restore_miss.py
+8cd6df0c8f1160ddaf96411b3dc35e08601e95a56b8181ba531c9befa665dbe0  45174  c10_restore_miss_replay.py
+e30a287b11819976409f2d3087c55990a6ab7b49e6d353a2a3cb0f5547481bfd  164278354  lab/c10_restore_miss.npz
+e573520c27f4dcaac94d87c6d631afdef12df442e4c800beee812bdb25a40ee4  101505500  lab/c10_restore_miss_replay.npz

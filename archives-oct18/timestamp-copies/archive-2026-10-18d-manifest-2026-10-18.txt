@@ -1,0 +1,16 @@
+SEALED ARCHIVE MANIFEST
+format: 1
+tool: seal_archive.py 1.0
+author: Georg Ernest
+created: 2026-10-18T15:35:18-04:00 (this computer's clock; the timestamp is the proof of time)
+folder: archive-2026-10-18d
+algorithm: sha256
+files: 4
+bytes: 163053
+excluded: .DS_Store, ._*, Thumbs.db, desktop.ini, ~$*, __pycache__, *.pyc, .git, .ipynb_checkpoints
+skipped links: none
+
+0d46f0d3f5e33b2665e670c8b76b126a8c64732e2d944ce7af7b88c9462b7ef6  12916  2026-10-18-refresh-letter.md
+40bfb979c7df8e8504e41060807e2dc0200c05c71254e24cd05808bdc34bb8b9  7739  OUTCOME_c10_refresh.md
+eebe628e4e6c459d613abd33bff0f198e2b5118f075dc6ae8f1401f225262f3a  30406  c10_refresh.py
+bac69e5ead11d386b559694afa446721668d00f62bdf978abbe4fae8f7feb6fa  111992  lab/c10_refresh_draws.npz

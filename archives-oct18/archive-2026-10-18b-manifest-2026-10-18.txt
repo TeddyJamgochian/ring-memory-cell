@@ -1,0 +1,20 @@
+SEALED ARCHIVE MANIFEST
+format: 1
+tool: seal_archive.py 1.0
+author: Georg Ernest
+created: 2026-10-18T10:19:18-04:00 (this computer's clock; the timestamp is the proof of time)
+folder: archive-2026-10-18b
+algorithm: sha256
+files: 8
+bytes: 156794552
+excluded: .DS_Store, ._*, Thumbs.db, desktop.ini, ~$*, __pycache__, *.pyc, .git, .ipynb_checkpoints
+skipped links: none
+
+df5ef145d817fbcc8c50776d18e1d8e19d5b65a133ab9e904945b0dba717c1a7  144679  OUTCOME_c10_fourth_ring_slope.md
+236bdb940190ba79dc98359e92214aba4f691c882ea8d731761034545d2c3e63  12118  PREDICTION_c10_fourth_ring_slope.md
+2375363ec66c0d44484b9bc8051f671eebbca65933ec98f89d237d98517ba046  16542  c10_slope.py
+4fb6811ba47380445fff75a7f133d85127e8b2c6a12f8349386209f107d2e0e9  156610618  lab/c10_fourth_ring_slope.npz
+07ef574df2a3a3365d35521e12d8914b29cad115b062440e6c7e32615d311f0d  4041  log_hex7_clocked_gate.txt
+0f86724b0a2d544fdaf0c99606cb7d000fd19f94729ecd18aa9a8f1bff102321  4232  log_hex7_e_operating_point.txt
+9d10b61ef441f9fed33b0c5d4d5fc04c07af42625133eb163d57a3f319e186f1  313  log_hex7_stagger_clock.txt
+c602091ca9cb810451cadd0d11c91ca2b4b785764a5fc764940a1510006651b4  2009  obtain-log.txt

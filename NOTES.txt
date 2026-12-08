@@ -1,0 +1,29 @@
+Collection notes. Paths searched, files not found, and files whose names say draft or not sealed. No reading of results.
+
+Missing runners. Searched C:\Users\Georg\archive-2026-10-18, archive-2026-10-18b, archive-2026-10-18c, C:\Users\Georg\wren-local, C:\Users\Georg\OneDrive\Desktop\wren, and C:\Users\Georg\Downloads for a .py whose name matched the letter. Not found:
+- paired-definition
+- neighbor-rule (PREDICTION_c10_fourth_ring_neighbor.md)
+- write-one-ring (PREDICTION_c10_fourth_ring_writeone.md)
+- sheet-retention (PREDICTION_c10_fourth_ring_retain.md)
+- nonzero-neighbor (PREDICTION_c10_fourth_ring_nonzero.md)
+- slope rescore. archive-2026-10-18c contains the letter, the outcome, and lab-log.txt. No .py. Downloads\RESCORE.py is a pattern_lines rescore and was not packed as this runner.
+
+Not found / not sealed:
+- one-column-read package. Searched those same trees for one_column*.py, a PREDICTION for one column, and a SEALED marker. Not found. OneDrive\Desktop\wren\NOTE_one_column.md calls itself a read, not a packet. It was not packed as a sealed file.
+- gap_parity. No OUTCOME_gap_parity.md and no SESSION_gap_parity.md under wren-local\lab\gap_parity. The packed letter is Downloads\PREDICTION_gap_parity (1).md, 12188 bytes, SHA-256 19995f7ac5551e1441c0cd865647ce9dd848da9d603f38447deb227c294536e2, the hash printed on line 1 of gap_parity_stdout.log. Its header says Draft 1 for check, not sealed. The unsuffixed Downloads\PREDICTION_gap_parity.md is a different file, 11871 bytes, SHA-256 70d3aa1c6023f0593e42e84883c287675bf44aacb7d87c330842db0d4fd5958c, and was not packed.
+- fault-model. No SESSION file and no SEALED marker. The letter header says Not sealed. The packed file is the 6502-byte letter named by OUTCOME_c10_fault_model.md, SHA-256 bd398cd93b8c480588313595096074de2e8f8b718de01a38b6fba8ec30a881e9. The DRAFT file was left unpacked.
+- averaged_dial. No file named PREDICTION_averaged_dial.md. Packed PREDICTION_averaged_dial_draft2.md from the lab folder.
+- pattern_lines. The lab file is named PREDICTION_pattern_lines.md. Its header still says draft 3, not sealed. Bytes were not edited. Draft-2 letter, outcome, session, and runner were not substituted.
+- pattern_lines SHA256SUMS_draft2.txt is the draft-2 sums file sitting in that folder. No unsuffixed SHA256SUMS.txt was in lab\pattern_lines.
+- restore_cycle. Letter, outcome, restore_cycle.py, and lab\restore_cycle\SEALED are packed. No SESSION_restore_cycle.md was found.
+- ERRATA. The only ERRATA file packed is Downloads\ERRATA_triple_backgrounds.md. Downloads\ERRATA_triple_backgrounds (1).md is a different shorter file and was not packed. No ERRATA_*.md was found under wren-local for the named letters.
+
+Names kept. gap-parity and write-hold letters keep the Downloads " (1)" names. write-hold bytes match the hash on line 1 of write_hold_stdout.log, c4651460969f9e21aee64d35976c9ea9f83ff0e5268ed4774ad0d50af2d9861e. The unsuffixed Downloads\PREDICTION_write_hold.md does not. restore-noise bytes match the hash on line 3 of restore_noise_stdout.log, 52da555514e5e921badf15f410d1590edf6701213f46d50ad0f4dfc935afa755. lock-cell bytes match the SPEC hash on line 1 of lock_cell_stdout.log, a6e943cf51e0ef5e0477a6de7b5bf46686e3123004a8cb2fe1f878afd522bc7d.
+
+Same bytes elsewhere, not packed a second time:
+- PARKED_2x2.npy packed from OneDrive\Desktop\wren\PARKED_2x2.npy. wren-local\lab\tau_point\PARKED_2x2.npy has the same SHA-256 2b5e386665bb5b919a2106df88a9c8342cdd769842677d04630cd092cdf76857.
+- averaged-dial library files are the tau_point copies named by run_averaged_dial.py and are not inside averaged_dial_run.zip. AD_REF and AD_ANCHORS are from the lab folder and are not inside that zip.
+- Oct 18 and Oct 18b .ots.bak files are the earlier proof files beside those manifests. timestamp-copies is the whole folder at C:\Users\Georg\timestamp-copies.
+- Neighbor, write-one, and sheet-retention arrays are inside archive-2026-10-18-sealed-2026-10-18.zip. They were not copied out a second time. The two arrays named on their own are in arrays-and-library.
+
+SHA256SUMS.txt lists every other file in this folder, one line, lowercase hex, two spaces, relative path with forward slashes. It does not list itself. Source paths are in SOURCES.txt.

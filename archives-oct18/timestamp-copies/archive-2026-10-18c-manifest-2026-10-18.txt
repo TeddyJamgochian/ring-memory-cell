@@ -1,0 +1,15 @@
+SEALED ARCHIVE MANIFEST
+format: 1
+tool: seal_archive.py 1.0
+author: Georg Ernest
+created: 2026-10-18T12:22:36-04:00 (this computer's clock; the timestamp is the proof of time)
+folder: archive-2026-10-18c
+algorithm: sha256
+files: 3
+bytes: 10899
+excluded: .DS_Store, ._*, Thumbs.db, desktop.ini, ~$*, __pycache__, *.pyc, .git, .ipynb_checkpoints
+skipped links: none
+
+a9742b0e267d1527d28b57f77e98ec37f8dd4e4b355b488d246b07f1b96d0fde  5384  OUTCOME_c10_slope_rescore.md
+018b419965a19d2a4cc05d1d1d907eb571c75f985cb105ca6277d1581a8a6f6a  4452  PREDICTION_c10_slope_rescore.md
+c355e9e5b63332fc7993520d08ab511df1cf56fd7abac3af82dd762e01a24298  1063  lab-log.txt

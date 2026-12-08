@@ -1,0 +1,389 @@
+PREDICTION 19995f7ac5551e1441c0cd865647ce9dd848da9d603f38447deb227c294536e2
+PREDICTION bytes 12188 CR 0 LF 171
+SCRIPT f2defd49c986fce12c40076ce25a2b88cb24b0d5afe7ada460da939b8dcaff3b
+Python 3.12.10 numpy 2.5.3
+FILE drawing_card_v2.py 9e5985b2a29ec29647f2526ef1efa7e27f1bcb32ad77f4b54746d718c9888332
+FILE SAME.py 93a9dd0de5d640514dfcf995a9b695ade354a9d9a9c5024090e8f9fa06e83a2b
+FILE run_pi_tilt_read.py 5eba512b3e869cc30d5b41a03301bb98c7b61442b49d9f1cef522d8817fc5d03
+FILE SPEC_open_gate_v2.md c6384f26b3debf648213b48dc81d2da3a48f7cb3f55c5936c740c5e12cee49d2
+FILE SESSION_w0_corner.md 82f4e5b0d889a0f053c0551d74cf9d3e64407ac70cdd2d1cbb20e341e8b90440
+FILE SESSION_parity_unequal.md fa88913f0d024c5f36d3be83abaab4c88cf08863bc402cf002bc38c59408acf7
+FILE GROUND_chiralA_H05.npy 5b03d267a392bb51473baf0cda52addd04d60c5efacd33cfbbc7bc1c991ee61e
+FILE PARKED_2x2.npy 2b5e386665bb5b919a2106df88a9c8342cdd769842677d04630cd092cdf76857
+FILE PARKED_3x2_t060.npy 6f42680aaa64b3b33224d50b7dc4abaaf098801debbb54a360c5a2c73de3b54d
+CARD self-test FAIL 0 SKIP 0
+COPY relax lines 234-279 0ef8d1d53704a6cba9a08c428346a51947e23936ec3af96db4587b8ef10a9cfb
+COPY label_step lines 282-299 5021130938bfedd1b1fc39962c8c40148af56be38d697d5cf5b6bafd910cf66a
+COPY classify lines 302-322 a0164f79fd50119c04a778dfdb2597300a712aae22b2fc2421fd928a1ccd398c
+SAME kept 2304 rejected 0
+SETTINGS PASS build w_open 0 erase w_e 0.5
+MAPS a=0.20 n=48 parts=['e', 'mx', 'my', 'r180']
+MAPS a=0.30 n=48 parts=['e', 'mx', 'my', 'r180']
+MAPS a=0.45 n=48 parts=['e', 'mx', 'my', 'r180']
+MAPS a=0.60 n=48 parts=['e', 'mx', 'my', 'r180']
+MAPS PASS 48 e mx my r180
+BUFFER GROUND 0dabcfc2e97d4fd881328f5ced9b1a0a28d8dda93f893c63ddff5b1a2645039a
+BUFFER X0 7c5c94bb5ef3a85daaf6d1dbf1556f4722847d69c9225c457be41957814b1025
+BUFFER P3 624bf7e8565aa0cd65c47c3d7600e02601f472872b7afdcc21cc8f4bb6b4467c
+WIND b=0 H(0,0) [(0, -2), (132, 2)]
+WIND b=2 H(1,0) [(1, -2), (133, 2)]
+WIND b=4 H(2,0) [(2, -2), (134, 2)]
+WIND b=6 H(3,0) [(3, -2), (135, 2)]
+WIND b=8 H(4,0) [(4, -2), (136, 2)]
+WIND b=10 H(5,0) [(5, -2), (137, 2)]
+WIND b=12 H(6,0) [(6, -2), (138, 2)]
+WIND b=14 H(7,0) [(7, -2), (139, 2)]
+WIND b=16 H(8,0) [(8, -2), (140, 2)]
+WIND b=18 H(9,0) [(9, -2), (141, 2)]
+WIND b=20 H(10,0) [(10, -2), (142, 2)]
+WIND b=22 H(11,0) [(11, -2), (143, 2)]
+A0 before steps chi 1 bad 0 dset 1 bad 0 raw 0 bad 0
+RELAX construct pair-g2
+  pair-g2 steps 9549 E -196.579060622518 set [1, 2, 3, 9, 10, 133, 134, 135, 141, 142] rest True g 9.985e-10 idx 0 zero 1 far 66 dist 8
+  chi [(1, 2), (2, -2), (3, 2), (9, 2), (10, -2), (133, -2), (134, 2), (135, -2), (141, -2), (142, 2)]
+RELAX construct pair-g3
+  pair-g3 steps 18758 E -196.469385646103 set [2, 3, 4, 9, 10, 134, 135, 136, 141, 142] rest True g 9.997e-10 idx 0 zero 1 far 60 dist 7
+  chi [(2, -2), (3, 2), (4, -2), (9, 2), (10, -2), (134, 2), (135, -2), (136, 2), (141, -2), (142, 2)]
+RELAX construct pair-g1
+  pair-g1 steps 25888 E -196.385057326035 set [0, 1, 2, 9, 10, 132, 133, 134, 141, 142] rest True g 9.999e-10 idx 0 zero 1 far 65 dist 8
+  chi [(0, -2), (1, 2), (2, -2), (9, 2), (10, -2), (132, 2), (133, -2), (134, 2), (141, -2), (142, 2)]
+RELAX construct P3+P3
+  P3+P3 steps 3105 E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] rest True g 9.988e-10 idx 0 zero 1 far 65 dist 7
+  chi [(1, 2), (2, -2), (3, 2), (8, -2), (9, 2), (10, -2), (133, -2), (134, 2), (135, -2), (140, 2), (141, -2), (142, 2)]
+CONSTRUCTION P3+P3 E -195.923778117650
+RELAX polish ground
+  polish ground steps 0 E -203.646752981719 rest True g 4.173e-13 idx 0 zero 1
+RELAX polish X0
+  polish X0 steps 0 E -200.455783854094 rest True g 9.914e-11 idx 0 zero 1
+RELAX polish P3
+  polish P3 steps 80 E -199.673205267194 rest True g 9.952e-10 idx 0 zero 1
+RELAX anchor-i a=0.60 open
+  MULTI anchor-i 0.60 H(7,0) k=-1 open H(11,0) k=-1 open
+  anchor-i open steps 8838 E -197.687404915393 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels H(7,0) k=-1 open H(11,0) k=-1 open
+RELAX anchor-i a=0.60 close
+  anchor-i close steps 2538 E -197.716458802057 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX anchor-i a=0.60 park
+  anchor-i park steps 3164 E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+ANCHOR PASS (i)
+CONSTRUCTION 5-run E -198.342657798532 rest True idx 0 zero 1
+RELAX anchor-ii a=0.60 open
+  anchor-ii open steps 5452 E -195.614608416645 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels H(4,0) k=+1 open
+RELAX anchor-ii a=0.60 close
+  anchor-ii close steps 2949 E -195.612123325919 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX anchor-ii a=0.60 park
+  anchor-ii park steps 8480 E -195.997086431786 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+ANCHOR PASS (ii)
+RELAX anchor-iii a=0.20 open
+  anchor-iii open steps 4469 E -197.239286500443 set [3, 4, 9, 10, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels H(2,0) k=-1 open
+RELAX anchor-iii a=0.20 close
+  anchor-iii close steps 1656 E -197.239278206166 set [3, 4, 9, 10, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX anchor-iii a=0.20 park
+  anchor-iii park steps 11708 E -197.289888617669 set [3, 4, 9, 10, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+ANCHOR PASS (iii)
+RELAX 4-run-build a=0.55 open
+  4-run-build open steps 5594 E -195.669958574476 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels H(1,0) k=-1 open
+RELAX 4-run-build a=0.55 close
+  4-run-build close steps 2700 E -195.668796265883 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX 4-run-build a=0.55 park
+  4-run-build park steps 8395 E -195.997086431786 set [1, 2, 3, 4, 9, 10, 133, 134, 135, 136, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX 4-run-erase a=0.55 erase_open
+  4-run-erase erase_open steps 4182 E -198.526205728560 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels H(9,0) k=+1 erase_open H(10,0) k=-1 erase_open
+RELAX 4-run-erase a=0.55 erase_close
+  4-run-erase erase_close steps 3262 E -198.477230968311 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run-erase a=0.55 park
+  4-run-erase park steps 3235 E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+CONSTRUCTION 4-run build_ok True erase_ok True rest True E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136]
+CONSTRUCTION Q gap 0.000e+00 dE 5.684e-14 chi True E -196.385057326035 set [4, 5, 6, 8, 9, 136, 137, 138, 140, 141]
+A0 end of letter 0 chi 134182 bad 0 dset 1 bad 0 raw 268004 bad 0
+LETTER0 HOLD
+OWN 4-run n=4 non-identity [('r180', 6, 0, 1), ('mx', 6, 0, 1), ('my', 0, 0, 1)]
+OWN P3+P3 n=4 non-identity [('r180', 0, 0, 1), ('mx', 0, 0, 1), ('my', 0, 0, 1)]
+OWN 5-run n=4 non-identity [('r180', 7, 0, -1), ('mx', 7, 0, -1), ('my', 0, 0, 1)]
+RELAX 4-run a=0.20 open
+  4-run open steps 4223 E -198.997647727404 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.20 close
+  4-run close steps 3360 E -199.003555190682 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.20 park
+  4-run park steps 2974 E -199.080477165936 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+  MIRROR 4-run a=0.20 open n=4 worst 5.313e-11
+  MIRROR 4-run a=0.20 close n=4 worst 2.321e-11
+  MIRROR 4-run a=0.20 park n=4 worst 4.382e-11
+ROW 4-run a=0.20 Unchanged E -199.080477165936 set [1, 2, 3, 4, 133, 134, 135, 136] labels none
+RELAX P3+P3 a=0.20 open
+  MULTI P3+P3 0.20 H(3,0) k=+1 open H(8,0) k=-1 open
+  P3+P3 open steps 5079 E -197.302833032131 set [1, 2, 9, 10, 133, 134, 141, 142] sum True idx 0 zero 1
+    labels H(3,0) k=+1 open H(8,0) k=-1 open
+RELAX P3+P3 a=0.20 close
+  P3+P3 close steps 1840 E -197.302826960499 set [1, 2, 9, 10, 133, 134, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.20 park
+  P3+P3 park steps 8098 E -197.357925314347 set [1, 2, 9, 10, 133, 134, 141, 142] sum True idx 0 zero 1
+    labels none
+  MIRROR P3+P3 a=0.20 open n=4 worst 2.483e-11
+  MIRROR P3+P3 a=0.20 close n=4 worst 1.140e-11
+  MIRROR P3+P3 a=0.20 park n=4 worst 6.697e-11
+ROW P3+P3 a=0.20 Changed E -197.357925314347 set [1, 2, 9, 10, 133, 134, 141, 142] labels H(3,0) k=+1 open H(8,0) k=-1 open
+RELAX g=1 a=0.20 open
+  g=1 open steps 5229 E -197.642391207962 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels H(11,0) k=-1 open
+RELAX g=1 a=0.20 close
+  g=1 close steps 3493 E -197.662002388338 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX g=1 a=0.20 park
+  g=1 park steps 3027 E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+ROW g=1 a=0.20 Changed E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] labels H(11,0) k=-1 open
+RELAX Q a=0.20 open
+  Q open steps 5229 E -197.642391207962 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels H(7,0) k=-1 open
+RELAX Q a=0.20 close
+  Q close steps 3493 E -197.662002388338 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+RELAX Q a=0.20 park
+  Q park steps 3027 E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+ROW Q a=0.20 Changed E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] labels H(7,0) k=-1 open
+RELAX 5-run a=0.20 open
+  MULTI 5-run 0.20 H(7,0) k=+1 open H(11,0) k=+1 open H(8,0) k=-1 open H(10,0) k=-1 open H(9,0) k=+1 open
+  5-run open steps 4785 E -203.523777749463 set [] sum True idx 0 zero 1
+    labels H(7,0) k=+1 open H(11,0) k=+1 open H(8,0) k=-1 open H(10,0) k=-1 open H(9,0) k=+1 open
+RELAX 5-run a=0.20 close
+  5-run close steps 2 E -203.523777749461 set [] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.20 park
+  5-run park steps 243 E -203.646752981719 set [] sum True idx 0 zero 1
+    labels none
+  MIRROR 5-run a=0.20 open n=4 worst 6.107e-13
+  MIRROR 5-run a=0.20 close n=4 worst 4.071e-13
+  MIRROR 5-run a=0.20 park n=4 worst 6.107e-13
+ROW 5-run a=0.20 Changed E -203.646752981719 set [] labels H(7,0) k=+1 open H(11,0) k=+1 open H(8,0) k=-1 open H(10,0) k=-1 open H(9,0) k=+1 open
+QMATCH a=0.20 open gap 1.303e-11 dE 1.705e-13 chi True ok True
+QMATCH a=0.20 close gap 1.303e-11 dE 8.527e-14 chi True ok True
+QMATCH a=0.20 park gap 9.771e-12 dE 1.137e-13 chi True ok True
+RELAX 4-run a=0.30 open
+  4-run open steps 3383 E -198.907769337588 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.30 close
+  4-run close steps 2901 E -198.907487608241 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.30 park
+  4-run park steps 3101 E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+  MIRROR 4-run a=0.30 open n=4 worst 3.114e-11
+  MIRROR 4-run a=0.30 close n=4 worst 3.440e-11
+  MIRROR 4-run a=0.30 park n=4 worst 2.504e-11
+ROW 4-run a=0.30 Unchanged E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] labels none
+RELAX P3+P3 a=0.30 open
+  P3+P3 open steps 3815 E -195.811698638836 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.30 close
+  P3+P3 close steps 3351 E -195.826232845344 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.30 park
+  P3+P3 park steps 3264 E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+  MIRROR P3+P3 a=0.30 open n=4 worst 2.239e-11
+  MIRROR P3+P3 a=0.30 close n=4 worst 1.303e-11
+  MIRROR P3+P3 a=0.30 park n=4 worst 2.443e-11
+ROW P3+P3 a=0.30 Unchanged E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] labels none
+RELAX g=1 a=0.30 open
+  g=1 open steps 3874 E -197.577057747956 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels H(11,0) k=-1 open
+RELAX g=1 a=0.30 close
+  g=1 close steps 3086 E -197.577457773435 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX g=1 a=0.30 park
+  g=1 park steps 3180 E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+ROW g=1 a=0.30 Changed E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] labels H(11,0) k=-1 open
+RELAX Q a=0.30 open
+  Q open steps 3874 E -197.577057747956 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels H(7,0) k=-1 open
+RELAX Q a=0.30 close
+  Q close steps 3086 E -197.577457773435 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+RELAX Q a=0.30 park
+  Q park steps 3180 E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+ROW Q a=0.30 Changed E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] labels H(7,0) k=-1 open
+RELAX 5-run a=0.30 open
+  5-run open steps 2658 E -198.159967181631 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.30 close
+  5-run close steps 2982 E -198.180042795175 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.30 park
+  5-run park steps 2959 E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+  MIRROR 5-run a=0.30 open n=4 worst 6.107e-13
+  MIRROR 5-run a=0.30 close n=4 worst 1.221e-12
+  MIRROR 5-run a=0.30 park n=4 worst 6.107e-13
+ROW 5-run a=0.30 Unchanged E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] labels none
+QMATCH a=0.30 open gap 1.628e-11 dE 2.842e-14 chi True ok True
+QMATCH a=0.30 close gap 6.514e-12 dE 0.000e+00 chi True ok True
+QMATCH a=0.30 park gap 6.514e-12 dE 2.842e-14 chi True ok True
+RELAX 4-run a=0.45 open
+  4-run open steps 3250 E -198.694809953128 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.45 close
+  4-run close steps 2639 E -198.694391707514 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.45 park
+  4-run park steps 3047 E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+  MIRROR 4-run a=0.45 open n=4 worst 3.440e-11
+  MIRROR 4-run a=0.45 close n=4 worst 3.440e-11
+  MIRROR 4-run a=0.45 park n=4 worst 1.913e-11
+ROW 4-run a=0.45 Unchanged E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] labels none
+RELAX P3+P3 a=0.45 open
+  P3+P3 open steps 3708 E -195.716362072865 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.45 close
+  P3+P3 close steps 2867 E -195.717030562031 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.45 park
+  P3+P3 park steps 3378 E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+  MIRROR P3+P3 a=0.45 open n=4 worst 3.379e-11
+  MIRROR P3+P3 a=0.45 close n=4 worst 2.239e-11
+  MIRROR P3+P3 a=0.45 park n=4 worst 2.728e-11
+ROW P3+P3 a=0.45 Unchanged E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] labels none
+RELAX g=1 a=0.45 open
+  g=1 open steps 3742 E -197.392200838870 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels H(11,0) k=-1 open
+RELAX g=1 a=0.45 close
+  g=1 close steps 2660 E -197.391781785576 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX g=1 a=0.45 park
+  g=1 park steps 3229 E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+ROW g=1 a=0.45 Changed E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] labels H(11,0) k=-1 open
+RELAX Q a=0.45 open
+  Q open steps 3742 E -197.392200838870 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels H(7,0) k=-1 open
+RELAX Q a=0.45 close
+  Q close steps 2660 E -197.391781785576 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+RELAX Q a=0.45 park
+  Q park steps 3229 E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+ROW Q a=0.45 Changed E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] labels H(7,0) k=-1 open
+RELAX 5-run a=0.45 open
+  5-run open steps 3260 E -197.989067676848 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.45 close
+  5-run close steps 2234 E -197.988374985337 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.45 park
+  5-run park steps 3097 E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+  MIRROR 5-run a=0.45 open n=4 worst 1.221e-12
+  MIRROR 5-run a=0.45 close n=4 worst 6.107e-13
+  MIRROR 5-run a=0.45 park n=4 worst 6.107e-13
+ROW 5-run a=0.45 Unchanged E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] labels none
+QMATCH a=0.45 open gap 6.514e-12 dE 5.684e-14 chi True ok True
+QMATCH a=0.45 close gap 6.514e-12 dE 2.842e-14 chi True ok True
+QMATCH a=0.45 park gap 9.771e-12 dE 1.705e-13 chi True ok True
+RELAX 4-run a=0.60 open
+  4-run open steps 3896 E -198.406670525152 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.60 close
+  4-run close steps 3323 E -198.403586074521 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+RELAX 4-run a=0.60 park
+  4-run park steps 2993 E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] sum True idx 0 zero 1
+    labels none
+  MIRROR 4-run a=0.60 open n=4 worst 3.949e-11
+  MIRROR 4-run a=0.60 close n=4 worst 2.972e-11
+  MIRROR 4-run a=0.60 park n=4 worst 4.275e-11
+ROW 4-run a=0.60 Unchanged E -199.080477165937 set [1, 2, 3, 4, 133, 134, 135, 136] labels none
+RELAX P3+P3 a=0.60 open
+  P3+P3 open steps 4057 E -195.570347585171 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.60 close
+  P3+P3 close steps 3195 E -195.567473798881 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+RELAX P3+P3 a=0.60 park
+  P3+P3 park steps 3417 E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] sum True idx 0 zero 1
+    labels none
+  MIRROR P3+P3 a=0.60 open n=4 worst 2.361e-11
+  MIRROR P3+P3 a=0.60 close n=4 worst 2.300e-11
+  MIRROR P3+P3 a=0.60 park n=4 worst 2.728e-11
+ROW P3+P3 a=0.60 Unchanged E -195.923778117650 set [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] labels none
+RELAX g=1 a=0.60 open
+  g=1 open steps 4120 E -197.145241316089 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels H(11,0) k=-1 open
+RELAX g=1 a=0.60 close
+  g=1 close steps 3322 E -197.142398645754 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX g=1 a=0.60 park
+  g=1 park steps 3070 E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+ROW g=1 a=0.60 Changed E -197.731679007163 set [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] labels H(11,0) k=-1 open
+RELAX Q a=0.60 open
+  Q open steps 4120 E -197.145241316089 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels H(7,0) k=-1 open
+RELAX Q a=0.60 close
+  Q close steps 3322 E -197.142398645753 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+RELAX Q a=0.60 park
+  Q park steps 3070 E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] sum True idx 0 zero 1
+    labels none
+ROW Q a=0.60 Changed E -197.731679007163 set [4, 5, 6, 7, 8, 9, 136, 137, 138, 139, 140, 141] labels H(7,0) k=-1 open
+RELAX 5-run a=0.60 open
+  5-run open steps 5425 E -197.687404915393 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.60 close
+  5-run close steps 2538 E -197.716458802057 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+RELAX 5-run a=0.60 park
+  5-run park steps 3164 E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] sum True idx 0 zero 1
+    labels none
+  MIRROR 5-run a=0.60 open n=4 worst 6.107e-13
+  MIRROR 5-run a=0.60 close n=4 worst 1.221e-12
+  MIRROR 5-run a=0.60 park n=4 worst 6.107e-13
+ROW 5-run a=0.60 Unchanged E -198.342657798532 set [7, 8, 9, 10, 11, 139, 140, 141, 142, 143] labels none
+QMATCH a=0.60 open gap 6.514e-12 dE 1.137e-13 chi True ok True
+QMATCH a=0.60 close gap 1.628e-11 dE 1.137e-13 chi True ok True
+QMATCH a=0.60 park gap 1.628e-11 dE 1.990e-13 chi True ok True
+LETTER1 HOLD
+LETTER2 HOLD
+SCORE E 4-run a=0.20 HIT Unchanged labels [] landing [1, 2, 3, 4, 133, 134, 135, 136] E -199.080477165936
+SCORE E P3+P3 a=0.20 MISS Changed labels [{'bond': 'H(3,0)', 'k': 1, 'phase': 'open'}, {'bond': 'H(8,0)', 'k': -1, 'phase': 'open'}] landing [1, 2, 9, 10, 133, 134, 141, 142] E -197.357925314347
+SCORE E g=1 a=0.20 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+SCORE E 4-run a=0.30 HIT Unchanged labels [] landing [1, 2, 3, 4, 133, 134, 135, 136] E -199.080477165937
+SCORE E P3+P3 a=0.30 HIT Unchanged labels [] landing [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] E -195.923778117650
+SCORE E g=1 a=0.30 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+SCORE E 4-run a=0.45 HIT Unchanged labels [] landing [1, 2, 3, 4, 133, 134, 135, 136] E -199.080477165937
+SCORE E P3+P3 a=0.45 HIT Unchanged labels [] landing [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] E -195.923778117650
+SCORE E g=1 a=0.45 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+SCORE E 4-run a=0.60 HIT Unchanged labels [] landing [1, 2, 3, 4, 133, 134, 135, 136] E -199.080477165937
+SCORE E P3+P3 a=0.60 HIT Unchanged labels [] landing [1, 2, 3, 8, 9, 10, 133, 134, 135, 140, 141, 142] E -195.923778117650
+SCORE E g=1 a=0.60 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+SCORE O g=1 a=0.20 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+SCORE O g=1 a=0.60 HIT Changed labels [{'bond': 'H(11,0)', 'k': -1, 'phase': 'open'}] landing [0, 1, 2, 9, 10, 11, 132, 133, 134, 141, 142, 143] E -197.731679007163
+RULE E hits 11 hold False
+RULE O hits 2 hold True
+ANSWER E misses on P3+P3 or g=1
+LETTER3 MISS
+A0 calls chi 337320 bad 0 dset 1 bad 0 raw 673144 bad 0
+WALL 48.197
+DONE
