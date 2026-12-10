@@ -2,9 +2,9 @@
 
 Navigation map for the ring / winding-number memory cell file pack. This file lists where things are and how to check them. It does not describe or interpret results.
 
-## Description (Tom's own words — to be written by Tom)
+## Description
 
-> [ TOM: write the description here. ]
+Simulation files, sealed prediction letters, outcomes, session logs, and desk-check bundles for a simulated memory cell in a 12×12 fully frustrated superconducting-island array, where a bit is a block of flipped faces held in a local energy minimum. All results are from simulation; nothing has been built or measured in hardware.
 
 ## Folder layout
 
@@ -13,27 +13,29 @@ Paths are relative to the top folder of the pack.
 | Folder / file | What it holds |
 |---|---|
 | `README_MAP.md` | This map. |
+| `RERUN.md` | How to rerun the library check and a sealed test, the files still missing, and what has been rerun so far. GitHub copy only. |
+| `CHANGES.md` | Changes to the GitHub copy since the Zenodo deposit. GitHub copy only. |
 | `README.txt` | Wren's short pack stub (collection only). |
 | `NOTES.txt` | Wren's collection notes: paths searched, files not found, file names kept. |
 | `SOURCES.txt` | Where on Tom's desktop each packed file came from. |
 | `SHA256SUMS.txt` | SHA-256 checksums for the 183 files of the original pack (it does not list itself). |
-| `ADDITIONS-SHA256SUMS.txt` | SHA-256 checksums for the 3 files in `additions/`. |
-| `KIT-SHA256SUMS.txt` | SHA-256 checksums for the 2 release-kit files in the top folder (`README_MAP.md`, `verify_seals.py`). |
+| `ADDITIONS-SHA256SUMS.txt` | SHA-256 checksums for the 5 files in `additions/`. The Zenodo copy's list has the 3 pi_tau files. |
+| `KIT-SHA256SUMS.txt` | SHA-256 checksums for the release-kit files in the top folder: `CHANGES.md`, `LICENSE`, `README.md`, `README_MAP.md`, `RERUN.md` and `verify_seals.py`. The Zenodo copy's list has `README_MAP.md` and `verify_seals.py`. |
 | `COMBINED-SHA256SUMS.txt` | `SHA256SUMS.txt` + `ADDITIONS-SHA256SUMS.txt` + `KIT-SHA256SUMS.txt`, sorted by path (188 lines). Zenodo copy only. |
 | `GITHUB-SHA256SUMS.txt` | SHA-256 checksums for every file in the GitHub copy except itself. GitHub copy only. |
 | `ZENODO-ONLY-SHA256SUMS.txt` | The 3 listed files that are not in the GitHub copy (the two October archive zips and the slope array). GitHub copy only. |
 | `verify_seals.py` | Checksum checker (Python 3, standard library only). |
 | `sealed-letters/` | Prediction letters, one subfolder per test (31 files). |
 | `outcomes/` | Outcome files, one subfolder per test (34 files). There is no `outcomes/gap-parity/`. |
-| `sessions-scripts/` | Runner scripts (`.py`), session logs (`SESSION*.md`, 24 files), marks files, `SEALED` marker files, nested checksum files, `gap_parity_stdout.log`, `ERRATA_triple_backgrounds.md`, `averaged_dial_run.zip`. |
-| `additions/` | The pi_tau files, added after the pack was built: `PREDICTION_pi_tau.md` (from the box, `/workspace/ideas/letters/PREDICTION_pi_tau.md`), `OUTCOME_pi_tau.md` and `SESSION_pi_tau.md` (copied by Wren from Tom's desktop, `C:\Users\Georg\wren-local\lab\pi_tau`). |
+| `sessions-scripts/` | Runner scripts (`.py`), session logs (`SESSION*.md`, 24 files), marks files, `SEALED` marker files, nested checksum files, `gap_parity_stdout.log`, `ERRATA_triple_backgrounds.md` (superseded by `additions/ERRATA_triple_backgrounds_v2.md`), `averaged_dial_run.zip`. |
+| `additions/` | The pi_tau files, added after the pack was built: `PREDICTION_pi_tau.md` (from the box, `/workspace/ideas/letters/PREDICTION_pi_tau.md`), `OUTCOME_pi_tau.md` and `SESSION_pi_tau.md` (copied by Wren from Tom's desktop, `C:\Users\Georg\wren-local\lab\pi_tau`). Added to the GitHub copy on 2026-12-10 (see `CHANGES.md`): `ERRATA_triple_backgrounds_v2.md`, the final triple_backgrounds erratum, and `PATTERN_SWEEP.py`, which `arrays-and-library/averaged-dial/AD_ANCHORS.py` imports. |
 | `arrays-and-library/` | Arrays (`.npz`, `.npy`) and library files. `c10_fourth_ring_slope.npz` (156.6 MB) is in the Zenodo copy only. It is a duplicate of the bytes inside `archives-oct18/archive-2026-10-18b-sealed-2026-10-18.zip` (`archive-2026-10-18b/lab/c10_fourth_ring_slope.npz`); both have SHA-256 `4fb6811b…e0e9`. |
 | `archives-oct18/` | Two October archive zips, their manifests, `.ots` / `.ots.bak` / `.sha256` files, and `timestamp-copies/`. The two zip files are in the Zenodo copy only. |
 | `desk-checks-unsealed/` | Two unsealed desk-check zips: `desk_check_existing_draws_column.zip` and `desk_speed.zip`. |
 
 Two file names contain a space and " (1)": `sealed-letters/gap-parity/PREDICTION_gap_parity (1).md` and `sealed-letters/write-hold/PREDICTION_write_hold (1).md`.
 
-Where each copy is: see `SPLIT.md` in the release kit.
+Where each copy is: the Zenodo record (version 1.0) holds every file of the pack as first released. This GitHub copy holds all but the three files in `ZENODO-ONLY-SHA256SUMS.txt`, and has changed since the deposit; see `CHANGES.md`.
 
 ## Sealed-letter method
 
@@ -65,7 +67,7 @@ sha256sum -c GITHUB-SHA256SUMS.txt
 
 ## Sealed tests
 
-Result words are copied from INVENTORY.md §2.1. Hashes are the first 8 and last 4 hex characters of the file's SHA-256.
+Result words are copied from INVENTORY.md §2.1, a desk file that is not in this pack. Hashes are the first 8 and last 4 hex characters of the file's SHA-256.
 
 ### Tests listed in INVENTORY.md §2.1
 
@@ -137,6 +139,7 @@ Extra outcome/session variants are in the pack: `OUTCOME_P3_tau_start1.md`, `OUT
    Early October letters: the five Oct 16 letters' hashes appear in the Oct 18 archive manifest (`archives-oct18/archive-2026-10-18-manifest-2026-10-18.txt`); the slope letter's hash appears in the 18b manifest and in `c10_slope.py` (`EXPECT`); the slope rescore letter's hash appears in `archives-oct18/timestamp-copies/archive-2026-10-18c-manifest-2026-10-18.txt`. The OpenTimestamps files (`.ots`) each contain their manifest's hash. Whether they are anchored in the Bitcoin blockchain was not checked — **unverified**.
 6. **pi_tau: letter, outcome and session are all present, in `additions/`.** Sources: `additions/PREDICTION_pi_tau.md` (SHA-256 `84daa3d5905eca9f0c809ba716ae5eca910211c7978abae380ada9ff5d094175`, 14,028 bytes) came from the box, `/workspace/ideas/letters/PREDICTION_pi_tau.md`, and was added with Tom's agreement. `additions/OUTCOME_pi_tau.md` (`6676e8b5…009c`) and `additions/SESSION_pi_tau.md` (`38bc52a2…7da5`) were copied by Wren from Tom's desktop, `C:\Users\Georg\wren-local\lab\pi_tau`. The outcome and session both print `SEAL 84daa3d5…094175`, which is the letter's hash. The letter's own header says "Draft 3 for check. Not sealed." The pi_tau runner (script hash 8b0b541d…899c, named in the outcome and session) was not found on the box.
 7. **Box-only supporting files not in the pack** (other desk-check zips, the mirror-write folder, `ERRATA_speed*.md`, and others; INVENTORY.md gap 20). Whether to add them is Tom's decision.
+8. **Two files the code needs are not in this pack.** `CRITERIA_plain_ffxy.md` (SHA-256 `8264f158…e828`), which `PLAIN_FFXY_PROBE.py` checks before anything else, so `SHAPE_LIB_CHECK.py` and every runner that launches it stop without it; and `SAME.py`, which `run_lock_cell.py` imports. See `RERUN.md`.
 
 ## Credit
 

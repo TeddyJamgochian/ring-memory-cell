@@ -2,7 +2,7 @@
 
 **Archived on Zenodo: [https://doi.org/10.5281/zenodo.24988725](https://doi.org/10.5281/zenodo.24988725)**
 
-<sub>The full set, including the larger files, is in the Zenodo record. The DOI resolves once the record is published.</sub>
+<sub>The full set, including the larger files, is in the Zenodo record (version 1.0, published December 8, 2026). This GitHub copy has changed since; see [`CHANGES.md`](CHANGES.md).</sub>
 
 Simulation files, sealed prediction letters, outcomes, session logs, and desk-check bundles for a simulated memory cell in a 12×12 fully frustrated superconducting-island array, where a bit is a block of flipped faces held in a local energy minimum. All results are from simulation; nothing has been built or measured in hardware.
 
@@ -22,6 +22,10 @@ Simulation files, sealed prediction letters, outcomes, session logs, and desk-ch
 - With GNU coreutils, check this GitHub copy with `sha256sum -c GITHUB-SHA256SUMS.txt`. (Plain `sha256sum -c SHA256SUMS.txt` reports the 3 Zenodo-only files as missing here.)
 
 A map of the folders and files is in [`README_MAP.md`](README_MAP.md). Wren's collection notes are in [`NOTES.txt`](NOTES.txt), and [`README.txt`](README.txt) is Wren's original short pack stub.
+
+## Rerunning
+
+[`RERUN.md`](RERUN.md) says how to rerun the library check and a sealed test, which files are still missing, and what has been rerun so far.
 
 ## Credit
 
